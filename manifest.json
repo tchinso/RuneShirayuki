@@ -1,0 +1,724 @@
+{
+  "items": {
+    "fashion_streetwear": {
+      "index": 90,
+      "outfit_id": "fashion_streetwear",
+      "scene": "Neon city crosswalk at night",
+      "filename": "090_fashion_streetwear.png",
+      "bytes": 3330535,
+      "downloaded_at": "2026-12-17T13:37:46.325Z"
+    },
+    "fashion_vintage": {
+      "index": 89,
+      "outfit_id": "fashion_vintage",
+      "scene": "1950s diner street",
+      "filename": "089_fashion_vintage.png",
+      "bytes": 3639545,
+      "downloaded_at": "2026-12-17T13:37:47.985Z"
+    },
+    "fashion_mori": {
+      "index": 88,
+      "outfit_id": "fashion_mori",
+      "scene": "Forest cottage doorway",
+      "filename": "088_fashion_mori.png",
+      "bytes": 3647135,
+      "downloaded_at": "2026-12-17T13:37:51.432Z"
+    },
+    "fashion_preppy": {
+      "index": 87,
+      "outfit_id": "fashion_preppy",
+      "scene": "New England campus autumn",
+      "filename": "087_fashion_preppy.png",
+      "bytes": 3733262,
+      "downloaded_at": "2026-12-17T13:37:54.914Z"
+    },
+    "fashion_punk": {
+      "index": 86,
+      "outfit_id": "fashion_punk",
+      "scene": "Skate park at dusk",
+      "filename": "086_fashion_punk.png",
+      "bytes": 3312865,
+      "downloaded_at": "2026-12-17T13:38:31.273Z"
+    },
+    "fashion_gothic": {
+      "index": 85,
+      "outfit_id": "fashion_gothic",
+      "scene": "Cobblestone alley at midnight",
+      "filename": "085_fashion_gothic.png",
+      "bytes": 3057051,
+      "downloaded_at": "2026-12-17T13:38:35.310Z"
+    },
+    "fantasy_fairy": {
+      "index": 84,
+      "outfit_id": "fantasy_fairy",
+      "scene": "Enchanted forest clearing",
+      "filename": "084_fantasy_fairy.png",
+      "bytes": 3432442,
+      "downloaded_at": "2026-12-17T13:38:38.758Z"
+    },
+    "fantasy_alchemist": {
+      "index": 83,
+      "outfit_id": "fantasy_alchemist",
+      "scene": "Alchemist's workshop",
+      "filename": "083_fantasy_alchemist.png",
+      "bytes": 3416802,
+      "downloaded_at": "2026-12-17T13:38:42.240Z"
+    },
+    "fantasy_mage": {
+      "index": 82,
+      "outfit_id": "fantasy_mage",
+      "scene": "Tower study at sunset",
+      "filename": "082_fantasy_mage.png",
+      "bytes": 3113752,
+      "downloaded_at": "2026-12-17T13:38:45.748Z"
+    },
+    "job_gardener": {
+      "index": 81,
+      "outfit_id": "job_gardener",
+      "scene": "Greenhouse full of flowers",
+      "filename": "081_job_gardener.png",
+      "bytes": 3852464,
+      "downloaded_at": "2026-12-17T13:38:49.227Z"
+    },
+    "job_artist": {
+      "index": 80,
+      "outfit_id": "job_artist",
+      "scene": "Sunlit art studio",
+      "filename": "080_job_artist.png",
+      "bytes": 3447077,
+      "downloaded_at": "2026-12-17T13:38:52.718Z"
+    },
+    "job_chef": {
+      "index": 79,
+      "outfit_id": "job_chef",
+      "scene": "Restaurant kitchen at dinner prep",
+      "filename": "079_job_chef.png",
+      "bytes": 3470520,
+      "downloaded_at": "2026-12-17T13:38:56.181Z"
+    },
+    "job_barista": {
+      "index": 78,
+      "outfit_id": "job_barista",
+      "scene": "Small coffee shop behind counter",
+      "filename": "078_job_barista.png",
+      "bytes": 3271290,
+      "downloaded_at": "2026-12-17T13:38:59.766Z"
+    },
+    "job_librarian": {
+      "index": 77,
+      "outfit_id": "job_librarian",
+      "scene": "Library checkout desk",
+      "filename": "077_job_librarian.png",
+      "bytes": 3762200,
+      "downloaded_at": "2026-12-17T13:39:03.326Z"
+    },
+    "sports_baseball": {
+      "index": 76,
+      "outfit_id": "sports_baseball",
+      "scene": "Baseball practice field",
+      "filename": "076_sports_baseball.png",
+      "bytes": 2930198,
+      "downloaded_at": "2026-12-17T13:39:06.822Z"
+    },
+    "sports_dance": {
+      "index": 75,
+      "outfit_id": "sports_dance",
+      "scene": "Sunlit studio mirrors",
+      "filename": "075_sports_dance.png",
+      "bytes": 2674330,
+      "downloaded_at": "2026-12-17T13:39:10.333Z"
+    },
+    "sports_tennis": {
+      "index": 74,
+      "outfit_id": "sports_tennis",
+      "scene": "Sunny clay tennis court",
+      "filename": "074_sports_tennis.png",
+      "bytes": 3073212,
+      "downloaded_at": "2026-12-17T13:39:13.888Z"
+    },
+    "sports_tracksuit": {
+      "index": 73,
+      "outfit_id": "sports_tracksuit",
+      "scene": "Morning running track",
+      "filename": "073_sports_tracksuit.png",
+      "bytes": 2925208,
+      "downloaded_at": "2026-12-17T13:39:17.376Z"
+    },
+    "cheongsam_jacket": {
+      "index": 72,
+      "outfit_id": "cheongsam_jacket",
+      "scene": "Lantern-lit garden pavilion",
+      "filename": "072_cheongsam_jacket.png",
+      "bytes": 3172221,
+      "downloaded_at": "2026-12-17T13:39:20.862Z"
+    },
+    "qipao": {
+      "index": 71,
+      "outfit_id": "qipao",
+      "scene": "Republic-era tea house",
+      "filename": "071_qipao.png",
+      "bytes": 3184130,
+      "downloaded_at": "2026-12-17T13:39:24.407Z"
+    },
+    "hanbok": {
+      "index": 70,
+      "outfit_id": "hanbok",
+      "scene": "Palace autumn lake",
+      "filename": "070_hanbok.png",
+      "bytes": 3795000,
+      "downloaded_at": "2026-12-17T13:39:28.054Z"
+    },
+    "miko": {
+      "index": 69,
+      "outfit_id": "miko",
+      "scene": "Snowy shrine courtyard",
+      "filename": "069_miko.png",
+      "bytes": 3485120,
+      "downloaded_at": "2026-12-17T13:39:31.673Z"
+    },
+    "kimono_haori": {
+      "index": 68,
+      "outfit_id": "kimono_haori",
+      "scene": "Quiet Kyoto backstreet",
+      "filename": "068_kimono_haori.png",
+      "bytes": 2978025,
+      "downloaded_at": "2026-12-17T13:39:35.223Z"
+    },
+    "kimono_yukata": {
+      "index": 67,
+      "outfit_id": "kimono_yukata",
+      "scene": "Summer festival night",
+      "filename": "067_kimono_yukata.png",
+      "bytes": 3430568,
+      "downloaded_at": "2026-12-17T13:39:38.797Z"
+    },
+    "kimono_furisode": {
+      "index": 66,
+      "outfit_id": "kimono_furisode",
+      "scene": "Temple garden in early spring",
+      "filename": "066_kimono_furisode.png",
+      "bytes": 3734065,
+      "downloaded_at": "2026-12-17T13:39:42.311Z"
+    },
+    "sleep_onesie": {
+      "index": 65,
+      "outfit_id": "sleep_onesie",
+      "scene": "Snowy cabin pajama morning",
+      "filename": "065_sleep_onesie.png",
+      "bytes": 3351961,
+      "downloaded_at": "2026-12-17T13:39:46.563Z"
+    },
+    "sleep_robe": {
+      "index": 64,
+      "outfit_id": "sleep_robe",
+      "scene": "Morning balcony",
+      "filename": "064_sleep_robe.png",
+      "bytes": 3057361,
+      "downloaded_at": "2026-12-17T13:39:50.116Z"
+    },
+    "sleep_nightgown": {
+      "index": 63,
+      "outfit_id": "sleep_nightgown",
+      "scene": "Moonlit attic room",
+      "filename": "063_sleep_nightgown.png",
+      "bytes": 2880058,
+      "downloaded_at": "2026-12-17T13:39:53.680Z"
+    },
+    "sleepwear": {
+      "index": 62,
+      "outfit_id": "sleepwear",
+      "scene": "Bedroom rainy night",
+      "filename": "062_sleepwear.png",
+      "bytes": 3188682,
+      "downloaded_at": "2026-12-17T13:39:57.250Z"
+    },
+    "party_festive": {
+      "index": 61,
+      "outfit_id": "party_festive",
+      "scene": "Holiday fireplace party",
+      "filename": "061_party_festive.png",
+      "bytes": 3566854,
+      "downloaded_at": "2026-12-17T13:40:01.537Z"
+    },
+    "party_ball": {
+      "index": 60,
+      "outfit_id": "party_ball",
+      "scene": "Enchanted palace ballroom",
+      "filename": "060_party_ball.png",
+      "bytes": 3488989,
+      "downloaded_at": "2026-12-17T13:40:05.069Z"
+    },
+    "formal_tea": {
+      "index": 59,
+      "outfit_id": "formal_tea",
+      "scene": "Garden conservatory tea party",
+      "filename": "059_formal_tea.png",
+      "bytes": 3905332,
+      "downloaded_at": "2026-12-17T13:40:08.790Z"
+    },
+    "formal_tuxedo": {
+      "index": 58,
+      "outfit_id": "formal_tuxedo",
+      "scene": "Theater lobby",
+      "filename": "058_formal_tuxedo.png",
+      "bytes": 2837640,
+      "downloaded_at": "2026-12-17T13:40:12.419Z"
+    },
+    "formal_cocktail": {
+      "index": 57,
+      "outfit_id": "formal_cocktail",
+      "scene": "Rooftop party at twilight",
+      "filename": "057_formal_cocktail.png",
+      "bytes": 3100058,
+      "downloaded_at": "2026-12-17T13:40:16.058Z"
+    },
+    "formal": {
+      "index": 56,
+      "outfit_id": "formal",
+      "scene": "Grand ballroom staircase",
+      "filename": "056_formal.png",
+      "bytes": 3599953,
+      "downloaded_at": "2026-12-17T13:40:19.664Z"
+    },
+    "autumn_prep": {
+      "index": 55,
+      "outfit_id": "autumn_prep",
+      "scene": "Campus library steps in autumn",
+      "filename": "055_autumn_prep.png",
+      "bytes": 3684779,
+      "downloaded_at": "2026-12-17T13:40:24.029Z"
+    },
+    "spring_trench": {
+      "index": 54,
+      "outfit_id": "spring_trench",
+      "scene": "Spring riverside promenade",
+      "filename": "054_spring_trench.png",
+      "bytes": 3292710,
+      "downloaded_at": "2026-12-17T13:40:27.628Z"
+    },
+    "raincoat": {
+      "index": 53,
+      "outfit_id": "raincoat",
+      "scene": "Rainy old town crossing",
+      "filename": "053_raincoat.png",
+      "bytes": 3480130,
+      "downloaded_at": "2026-12-17T13:40:31.248Z"
+    },
+    "winter_knit_dress": {
+      "index": 52,
+      "outfit_id": "winter_knit_dress",
+      "scene": "Morning cabin window",
+      "filename": "052_winter_knit_dress.png",
+      "bytes": 3430662,
+      "downloaded_at": "2026-12-17T13:40:34.933Z"
+    },
+    "winter_puffer": {
+      "index": 51,
+      "outfit_id": "winter_puffer",
+      "scene": "Snowy night shopping street",
+      "filename": "051_winter_puffer.png",
+      "bytes": 3600177,
+      "downloaded_at": "2026-12-17T13:40:38.753Z"
+    },
+    "winter_duffle": {
+      "index": 50,
+      "outfit_id": "winter_duffle",
+      "scene": "Alpine ski-lodge terrace",
+      "filename": "050_winter_duffle.png",
+      "bytes": 3670898,
+      "downloaded_at": "2026-12-17T13:40:42.483Z"
+    },
+    "winter": {
+      "index": 49,
+      "outfit_id": "winter",
+      "scene": "Snowy city bridge at dusk",
+      "filename": "049_winter.png",
+      "bytes": 3203972,
+      "downloaded_at": "2026-12-17T13:40:46.188Z"
+    },
+    "casual_cottagecore": {
+      "index": 48,
+      "outfit_id": "casual_cottagecore",
+      "scene": "Thatched cottage garden",
+      "filename": "048_casual_cottagecore.png",
+      "bytes": 4026822,
+      "downloaded_at": "2026-12-17T13:40:49.891Z"
+    },
+    "casual_sundress": {
+      "index": 47,
+      "outfit_id": "casual_sundress",
+      "scene": "Wildflower hillside",
+      "filename": "047_casual_sundress.png",
+      "bytes": 3716744,
+      "downloaded_at": "2026-12-17T13:40:53.558Z"
+    },
+    "casual_layered": {
+      "index": 46,
+      "outfit_id": "casual_layered",
+      "scene": "Art museum gallery",
+      "filename": "046_casual_layered.png",
+      "bytes": 3102294,
+      "downloaded_at": "2026-12-17T13:40:57.910Z"
+    },
+    "casual_tshirt_jeans": {
+      "index": 45,
+      "outfit_id": "casual_tshirt_jeans",
+      "scene": "City park bench",
+      "filename": "045_casual_tshirt_jeans.png",
+      "bytes": 3578419,
+      "downloaded_at": "2026-12-17T13:41:01.582Z"
+    },
+    "casual_dungaree_dress": {
+      "index": 44,
+      "outfit_id": "casual_dungaree_dress",
+      "scene": "Countryside cottage path",
+      "filename": "044_casual_dungaree_dress.png",
+      "bytes": 3756412,
+      "downloaded_at": "2026-12-17T13:41:05.312Z"
+    },
+    "casual_overalls": {
+      "index": 43,
+      "outfit_id": "casual_overalls",
+      "scene": "Weekend farmers market",
+      "filename": "043_casual_overalls.png",
+      "bytes": 3900614,
+      "downloaded_at": "2026-12-17T13:41:09.096Z"
+    },
+    "casual_hoodie": {
+      "index": 42,
+      "outfit_id": "casual_hoodie",
+      "scene": "Night convenience store street",
+      "filename": "042_casual_hoodie.png",
+      "bytes": 3065346,
+      "downloaded_at": "2026-12-17T13:41:12.817Z"
+    },
+    "casual": {
+      "index": 41,
+      "outfit_id": "casual",
+      "scene": "Cozy autumn living room",
+      "filename": "041_casual.png",
+      "bytes": 3478059,
+      "downloaded_at": "2026-12-17T13:41:16.550Z"
+    },
+    "maid_butler": {
+      "index": 40,
+      "outfit_id": "maid_butler",
+      "scene": "Elegant study library",
+      "filename": "040_maid_butler.png",
+      "bytes": 3326441,
+      "downloaded_at": "2026-12-17T13:41:20.285Z"
+    },
+    "maid_tea_room": {
+      "index": 39,
+      "outfit_id": "maid_tea_room",
+      "scene": "Afternoon tea room",
+      "filename": "039_maid_tea_room.png",
+      "bytes": 3357305,
+      "downloaded_at": "2026-12-17T13:41:23.970Z"
+    },
+    "maid_french": {
+      "index": 38,
+      "outfit_id": "maid_french",
+      "scene": "Parisian apartment morning",
+      "filename": "038_maid_french.png",
+      "bytes": 3589656,
+      "downloaded_at": "2026-12-17T13:41:27.672Z"
+    },
+    "maid_victorian": {
+      "index": 37,
+      "outfit_id": "maid_victorian",
+      "scene": "Victorian house kitchen",
+      "filename": "037_maid_victorian.png",
+      "bytes": 3061307,
+      "downloaded_at": "2026-12-17T13:41:31.555Z"
+    },
+    "maid_anime": {
+      "index": 36,
+      "outfit_id": "maid_anime",
+      "scene": "Maid café on a rainy evening",
+      "filename": "036_maid_anime.png",
+      "bytes": 3430024,
+      "downloaded_at": "2026-12-17T13:41:35.392Z"
+    },
+    "maid_cafe": {
+      "index": 35,
+      "outfit_id": "maid_cafe",
+      "scene": "Cozy neighborhood café counter",
+      "filename": "035_maid_cafe.png",
+      "bytes": 3190614,
+      "downloaded_at": "2026-12-17T13:41:39.309Z"
+    },
+    "maid_classic": {
+      "index": 34,
+      "outfit_id": "maid_classic",
+      "scene": "Grand old hotel corridor",
+      "filename": "034_maid_classic.png",
+      "bytes": 3036744,
+      "downloaded_at": "2026-12-17T13:41:43.047Z"
+    },
+    "lolita_qi": {
+      "index": 33,
+      "outfit_id": "lolita_qi",
+      "scene": "Suzhou garden moon gate",
+      "filename": "033_lolita_qi.png",
+      "bytes": 3472714,
+      "downloaded_at": "2026-12-17T13:41:46.848Z"
+    },
+    "lolita_wa": {
+      "index": 32,
+      "outfit_id": "lolita_wa",
+      "scene": "Kyoto shrine steps at maple season",
+      "filename": "032_lolita_wa.png",
+      "bytes": 3322630,
+      "downloaded_at": "2026-12-17T13:41:50.683Z"
+    },
+    "lolita_punk": {
+      "index": 31,
+      "outfit_id": "lolita_punk",
+      "scene": "Urban record alley",
+      "filename": "031_lolita_punk.png",
+      "bytes": 3315791,
+      "downloaded_at": "2026-12-17T13:41:54.402Z"
+    },
+    "lolita_kuro": {
+      "index": 30,
+      "outfit_id": "lolita_kuro",
+      "scene": "Moonlit mansion balcony",
+      "filename": "030_lolita_kuro.png",
+      "bytes": 3200985,
+      "downloaded_at": "2026-12-17T13:41:58.145Z"
+    },
+    "lolita_shiro": {
+      "index": 29,
+      "outfit_id": "lolita_shiro",
+      "scene": "Snow-white chapel garden",
+      "filename": "029_lolita_shiro.png",
+      "bytes": 3191438,
+      "downloaded_at": "2026-12-17T13:42:01.983Z"
+    },
+    "lolita_sailor": {
+      "index": 28,
+      "outfit_id": "lolita_sailor",
+      "scene": "Ocean-front promenade",
+      "filename": "028_lolita_sailor.png",
+      "bytes": 3247109,
+      "downloaded_at": "2026-12-17T13:42:05.819Z"
+    },
+    "lolita_country": {
+      "index": 27,
+      "outfit_id": "lolita_country",
+      "scene": "Country picnic meadow",
+      "filename": "027_lolita_country.png",
+      "bytes": 3945524,
+      "downloaded_at": "2026-12-17T13:42:09.646Z"
+    },
+    "lolita_classic": {
+      "index": 26,
+      "outfit_id": "lolita_classic",
+      "scene": "Antique rose garden conservatory",
+      "filename": "026_lolita_classic.png",
+      "bytes": 4057897,
+      "downloaded_at": "2026-12-17T13:42:13.623Z"
+    },
+    "lolita_sweet": {
+      "index": 25,
+      "outfit_id": "lolita_sweet",
+      "scene": "Pastel cake parlor",
+      "filename": "025_lolita_sweet.png",
+      "bytes": 3670418,
+      "downloaded_at": "2026-12-17T13:42:17.457Z"
+    },
+    "lolita_gothic": {
+      "index": 24,
+      "outfit_id": "lolita_gothic",
+      "scene": "Gothic cathedral at dusk",
+      "filename": "024_lolita_gothic.png",
+      "bytes": 3374784,
+      "downloaded_at": "2026-12-17T13:42:21.279Z"
+    },
+    "swim_sailor": {
+      "index": 23,
+      "outfit_id": "swim_sailor",
+      "scene": "Marina sailboat",
+      "filename": "023_swim_sailor.png",
+      "bytes": 3409887,
+      "downloaded_at": "2026-12-17T13:42:25.193Z"
+    },
+    "swim_dress": {
+      "index": 21,
+      "outfit_id": "swim_dress",
+      "scene": "Sunlit lake deck",
+      "filename": "021_swim_dress.png",
+      "bytes": 3557151,
+      "downloaded_at": "2026-12-17T13:42:29.128Z"
+    },
+    "swim_rashguard": {
+      "index": 20,
+      "outfit_id": "swim_rashguard",
+      "scene": "Surf-school beach",
+      "filename": "020_swim_rashguard.png",
+      "bytes": 3201578,
+      "downloaded_at": "2026-12-17T13:42:32.946Z"
+    },
+    "swim_flare_bikini": {
+      "index": 19,
+      "outfit_id": "swim_flare_bikini",
+      "scene": "Poolside cabana",
+      "filename": "019_swim_flare_bikini.png",
+      "bytes": 3544662,
+      "downloaded_at": "2026-12-17T13:42:36.834Z"
+    },
+    "swim_bikini": {
+      "index": 18,
+      "outfit_id": "swim_bikini",
+      "scene": "Tropical cove",
+      "filename": "018_swim_bikini.png",
+      "bytes": 3383506,
+      "downloaded_at": "2026-12-17T13:42:40.919Z"
+    },
+    "swim_sport_twopiece": {
+      "index": 17,
+      "outfit_id": "swim_sport_twopiece",
+      "scene": "Rooftop pool training",
+      "filename": "017_swim_sport_twopiece.png",
+      "bytes": 2918855,
+      "downloaded_at": "2026-12-17T13:42:45.618Z"
+    },
+    "swim_school_onepiece": {
+      "index": 16,
+      "outfit_id": "swim_school_onepiece",
+      "scene": "School pool early morning",
+      "filename": "016_swim_school_onepiece.png",
+      "bytes": 3145678,
+      "downloaded_at": "2026-12-17T13:42:49.539Z"
+    },
+    "school_military": {
+      "index": 15,
+      "outfit_id": "school_military",
+      "scene": "Academy ceremony hall",
+      "filename": "015_school_military.png",
+      "bytes": 2788172,
+      "downloaded_at": "2026-12-17T13:42:53.422Z"
+    },
+    "school_pinafore": {
+      "index": 14,
+      "outfit_id": "school_pinafore",
+      "scene": "Old schoolhouse veranda",
+      "filename": "014_school_pinafore.png",
+      "bytes": 3249894,
+      "downloaded_at": "2026-12-17T13:42:57.290Z"
+    },
+    "school_sweater_vest": {
+      "index": 13,
+      "outfit_id": "school_sweater_vest",
+      "scene": "Sports day field",
+      "filename": "013_school_sweater_vest.png",
+      "bytes": 3070965,
+      "downloaded_at": "2026-12-17T13:43:01.141Z"
+    },
+    "school_cardigan": {
+      "index": 12,
+      "outfit_id": "school_cardigan",
+      "scene": "Autumn library aisle",
+      "filename": "012_school_cardigan.png",
+      "bytes": 3286967,
+      "downloaded_at": "2026-12-17T13:43:04.994Z"
+    },
+    "school_winter": {
+      "index": 11,
+      "outfit_id": "school_winter",
+      "scene": "Snowy station platform",
+      "filename": "011_school_winter.png",
+      "bytes": 3113388,
+      "downloaded_at": "2026-12-17T13:43:09.613Z"
+    },
+    "school_summer": {
+      "index": 10,
+      "outfit_id": "school_summer",
+      "scene": "Beachside bus stop",
+      "filename": "010_school_summer.png",
+      "bytes": 3376568,
+      "downloaded_at": "2026-12-17T13:43:13.534Z"
+    },
+    "school_korean_vest": {
+      "index": 9,
+      "outfit_id": "school_korean_vest",
+      "scene": "Café study table",
+      "filename": "009_school_korean_vest.png",
+      "bytes": 3089521,
+      "downloaded_at": "2026-12-17T13:43:17.403Z"
+    },
+    "school_box_pleats": {
+      "index": 8,
+      "outfit_id": "school_box_pleats",
+      "scene": "Rainy-day bookshop window",
+      "filename": "008_school_box_pleats.png",
+      "bytes": 2904306,
+      "downloaded_at": "2026-12-17T13:43:21.315Z"
+    },
+    "school_jumper": {
+      "index": 7,
+      "outfit_id": "school_jumper",
+      "scene": "Gyeongbokgung-inspired autumn garden path",
+      "filename": "007_school_jumper.png",
+      "bytes": 3707587,
+      "downloaded_at": "2026-12-17T13:43:25.286Z"
+    },
+    "school_bolero": {
+      "index": 6,
+      "outfit_id": "school_bolero",
+      "scene": "Rooftop lunchtime",
+      "filename": "006_school_bolero.png",
+      "bytes": 3511110,
+      "downloaded_at": "2026-12-17T13:43:29.241Z"
+    },
+    "school_sailor": {
+      "index": 5,
+      "outfit_id": "school_sailor",
+      "scene": "Seaside school pier at sunset",
+      "filename": "005_school_sailor.png",
+      "bytes": 3128849,
+      "downloaded_at": "2026-12-17T13:43:33.206Z"
+    },
+    "school_british_prep": {
+      "index": 4,
+      "outfit_id": "school_british_prep",
+      "scene": "British boarding-school library",
+      "filename": "004_school_british_prep.png",
+      "bytes": 3386312,
+      "downloaded_at": "2026-12-17T13:43:37.108Z"
+    },
+    "school_japanese_loose": {
+      "index": 3,
+      "outfit_id": "school_japanese_loose",
+      "scene": "Japanese school courtyard in spring",
+      "filename": "003_school_japanese_loose.png",
+      "bytes": 3593729,
+      "downloaded_at": "2026-12-17T13:43:41.291Z"
+    },
+    "school_korean_cropped": {
+      "index": 2,
+      "outfit_id": "school_korean_cropped",
+      "scene": "Seoul-preppy study nook",
+      "filename": "002_school_korean_cropped.png",
+      "bytes": 2586807,
+      "downloaded_at": "2026-12-17T13:43:45.242Z"
+    },
+    "default": {
+      "index": 1,
+      "outfit_id": "default",
+      "scene": "After-class quiet hallway",
+      "filename": "001_default.png",
+      "bytes": 2877978,
+      "downloaded_at": "2026-12-17T13:43:49.211Z"
+    },
+    "swim_retro": {
+      "index": 22,
+      "outfit_id": "swim_retro",
+      "scene": "Retro beach boardwalk",
+      "filename": "022_swim_retro.png",
+      "bytes": 3547827,
+      "downloaded_at": "2026-12-17T13:53:30.630Z"
+    }
+  }
+}
